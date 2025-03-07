@@ -1,0 +1,12 @@
+- Server setup
+  - Server confifuration
+- Plugin development
+  - Events
+    - Listening to events
+    - Creating custom events
+  - Commands
+    - Creating a command
+    - Custom arguments
+  - Worlds
+    - Creating and configuring a world
+    - Chunk section providers
