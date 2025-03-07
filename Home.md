@@ -1,1 +1,1 @@
-Welcome to the Jet wiki!
+👋 Welcome to an official Jet wiki. Here you can find server setup and plugin develipment tutorials. It has been split to sections, which lets you navigate easier. Have fun!
