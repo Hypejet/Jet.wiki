@@ -1,0 +1,28 @@
+Jet lets you configure some aspects of the server, which are implemented by default. You will learn how to do that from this guide.
+
+# Initial confifuration guide
+Configuration of the server can be done by editing a `server.yaml` text file, whose defauls are generated on a first server startup.
+
+To change a specific field, you replace a text it follows. Reading this guide or comments before a field can help with knowing what the text should be replaced with.
+
+# Fields
+This section contains guides of changing specific confifuration fields.
+
+## `address`
+This field contains an address that the server should be available at. All strings containing a vaild address are accepted.
+
+## `port`
+A port that the server should be available at, it is bound to the server address. All valid port integers are accepted.
+
+## `compression-threshold`
+Specifies how many bytes does a packet need to become compressed. `0` indicates that all packets shoukd be compressed, negative values however disable the compression at all. All valid integer values are accepted.
+
+## `transport`
+A transport selector, which should be used for selecting a transport, which netty should use for networking. Valid values are:
+- `AUTO` - for an automatic transport selection, should be used in most cases
+- `EPOLL` - always selects an epoll transport, which is available only on linux platforms
+- `KQUEUE` - always selects an KQueue transport, which is only available on BSD and MacOS platforms
+- `NIO` - forces to always use a Java NIO transport
+
+## `unsupported-version-message`
+A message that clients using a protocol version, which is unsuported by the server should be disconnected with. All valid minimessage-format string are accepted.
