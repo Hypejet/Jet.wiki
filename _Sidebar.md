@@ -1,5 +1,5 @@
 - Server setup
-  - Server confifuration
+  - [Server configuration](https://github.com/Hypejet/Jet/wiki/Server-configuration)
 - Plugin development
   - Events
     - Listening to events
