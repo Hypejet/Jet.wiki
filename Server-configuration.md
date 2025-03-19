@@ -35,3 +35,9 @@ A maximum number of players that can join the server. By default this field has 
 
 ## `enabled-packs`
 An array of built-in Minecraft packs, which should be enabled. These packs specify data, such as biomes, which should be available on both clients and the server. All valid arrays of strings specifying valid Minecraft keys are accepted.
+
+## `transfers-allowed`
+Defines whether transferring from other servers to the server is allowed. All boolean values are allowed, where `true` allows transferring and `false` blocks it.
+
+## `transfers-not-allowed-message`
+Message that clients should be disconnected with when transferring from other servers and transferring is disabled. All valid minimessage-format strings are accepted.
